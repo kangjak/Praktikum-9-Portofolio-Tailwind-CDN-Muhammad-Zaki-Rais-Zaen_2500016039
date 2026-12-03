@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | Muhammad Zaki Rais Zaen - KiRa Creative</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'kira-dark': '#0f172a',
+            'kira-accent': '#f59e0b',
+            'kira-surface': '#1e293b',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo Nama di Kiri -->
+        <a href="#home" class="text-xl font-extrabold tracking-tight text-kira-dark hover:text-kira-accent transition-colors">
+          KiRa <span class="text-kira-accent">Creative</span>
+        </a>
+
+        <div class="hidden md:flex space-x-8">
+          <a href="#home" class="text-slate-600 font-medium hover:text-kira-accent focus:outline-none focus:text-kira-accent transition">Home</a>
+          <a href="#tentang" class="text-slate-600 font-medium hover:text-kira-accent focus:outline-none focus:text-kira-accent transition">Tentang</a>
+          <a href="#proyek" class="text-slate-600 font-medium hover:text-kira-accent focus:outline-none focus:text-kira-accent transition">Proyek</a>
+          <a href="#kontak" class="text-slate-600 font-medium hover:text-kira-accent focus:outline-none focus:text-kira-accent transition">Kontak</a>
+        </div>
+
+        <div class="md:hidden">
+          <button id="menu-btn" type="button" aria-label="Buka Menu" aria-expanded="false"
+            class="p-2 rounded-md text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-kira-accent active:bg-slate-200">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-2 shadow-md">
+      <a href="#home" class="block px-3 py-2 rounded-md text-slate-700 font-medium hover:bg-amber-50 hover:text-kira-accent">Home</a>
+      <a href="#tentang" class="block px-3 py-2 rounded-md text-slate-700 font-medium hover:bg-amber-50 hover:text-kira-accent">Tentang</a>
+      <a href="#proyek" class="block px-3 py-2 rounded-md text-slate-700 font-medium hover:bg-amber-50 hover:text-kira-accent">Proyek</a>
+      <a href="#kontak" class="block px-3 py-2 rounded-md text-slate-700 font-medium hover:bg-amber-50 hover:text-kira-accent">Kontak</a>
+    </div>
+  </nav>
+
+  <section id="home" class="bg-gradient-to-br from-kira-dark via-slate-900 to-kira-surface text-white py-20 md:py-28">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center flex flex-col items-center">
+      
+      <div class="w-32 h-32 md:w-36 md:h-36 rounded-full border-4 border-kira-accent shadow-xl overflow-hidden bg-kira-surface flex items-center justify-center mb-6">
+        <img src="profil.jpg" alt="Foto Profil Muhammad Zaki Rais Zaen" 
+             class="w-full h-full object-cover"
+             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');" />
+        <div class="hidden w-full h-full items-center justify-center bg-gradient-to-tr from-amber-600 to-kira-accent text-kira-dark font-extrabold text-3xl tracking-wider">
+          MZR
+        </div>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-3">
+        Muhammad Zaki Rais Zaen
+      </h1>
+      <p class="text-lg sm:text-xl text-kira-accent font-medium mb-8 tracking-wide">
+        Fotografer &bull; Graphic Designer
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center">
+        <a href="#proyek"
+           class="px-7 py-3 rounded-lg bg-kira-accent text-kira-dark font-bold shadow-md hover:bg-amber-400 focus:outline-none focus:ring-4 focus:ring-amber-300 active:scale-95 transition">
+          Lihat Proyek
+        </a>
+        <a href="#kontak"
+           class="px-7 py-3 rounded-lg border-2 border-slate-400 text-white font-semibold hover:border-kira-accent hover:text-kira-accent focus:outline-none focus:ring-4 focus:ring-slate-600 active:scale-95 transition">
+          Hubungi Saya
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang" class="py-16 md:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-kira-dark">Tentang Saya</h2>
+        <div class="w-16 h-1 bg-kira-accent mx-auto mt-3 rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+        <div class="space-y-4 text-slate-600 leading-relaxed text-justify">
+          <p>
+            Saya Rais, Mahasiswa Sistem Informasi Universitas Ahmad Dahlan dengan keahlian di bidang Desain dan Fotografi. Saya menggabungkan ketelitian teknis dengan kepekaan visual untuk menghasilkan karya kreatif yang komunikatif.
+          </p>
+          <p>
+            Saya berspesialisasi dalam mendesain pamflet, banner, serta berbagai kebutuhan media publikasi lainnya. Selain itu, saya juga sering dipercaya menjadi Panitia Dokumentasi di berbagai kegiatan sekolah maupun universitas, yang terus mengasah kemampuan saya di bidang fotografi dan desain.
+          </p>
+          <p>
+            Di luar perkuliahan, saya memiliki hobi fotografi dan desain grafis sebagai ruang eksplorasi gaya visual baru.
+          </p>
+        </div>
+
+        <div class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+          <h3 class="text-xl font-bold text-kira-dark mb-4">Keahlian & Perangkat Lunak</h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">Adobe Illustrator</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">Figma</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">Canva</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">Adobe Photoshop</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">Adobe Lightroom</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">After Effects</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">HTML</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">CSS</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">JavaScript</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-kira-dark text-white hover:bg-kira-accent hover:text-kira-dark transition cursor-default">Tailwind CSS</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-amber-100 text-amber-900 border border-amber-300 hover:bg-kira-accent hover:text-kira-dark transition cursor-default">Fotografi Event</span>
+            <span class="px-4 py-2 rounded-full text-sm font-semibold bg-amber-100 text-amber-900 border border-amber-300 hover:bg-kira-accent hover:text-kira-dark transition cursor-default">Desain Pamflet & Banner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PROJECTS SECTION (Grid 3 kolom, 1 di mobile, 3 kartu proyek) -->
+  <section id="proyek" class="py-16 md:py-24 bg-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-kira-dark">Proyek & Dokumentasi</h2>
+        <div class="w-16 h-1 bg-kira-accent mx-auto mt-3 rounded-full"></div>
+        <p class="text-slate-600 mt-3 max-w-xl mx-auto">Beberapa karya desain publikasi dan dokumentasi acara yang pernah saya kerjakan.</p>
+      </div>
+
+      <!-- Grid 3 Kolom (1 kolom di mobile, 2 di tablet, 3 di desktop) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Kartu Proyek 1: Fipex 7 -->
+        <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+          <div class="h-52 bg-slate-800 relative overflow-hidden flex items-center justify-center">
+            <img src="fipex.jpg" alt="Desain Fipex 7" 
+                 class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');" />
+            <div class="hidden text-slate-300 font-semibold text-sm px-4 text-center">
+              [Desain Fipex]
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold text-kira-dark mb-2">Fipex #7</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                Fipex #7 adalah kegiatan pameran tugas akhir yang ada di Program Studi Sistem Informasi.
+              </p>
+            </div>
+            <button onclick="bukaModal('Fipex #7', 'Menjadi anggota divisi PDD yang bertugas mengerjakan desain pamflet acara, desain banner publikasi, serta menjadi fotografer dokumentasi selama rangkaian kegiatan Fipex #7 berlangsung.', 'fipex.jpg', '[Desain Fipex]')"
+                    class="w-full py-2.5 px-4 rounded-lg bg-kira-dark text-white font-semibold text-sm hover:bg-kira-accent hover:text-kira-dark focus:outline-none focus:ring-2 focus:ring-kira-accent active:scale-95 transition">
+              Lihat Detail
+            </button>
+          </div>
+        </article>
+
+        <!-- Kartu Proyek 2: P2K 2026 -->
+        <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+          <div class="h-52 bg-slate-800 relative overflow-hidden flex items-center justify-center">
+            <img src="p2k.jpg" alt="Hasil foto P2K 2026" 
+                 class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');" />
+            <div class="hidden text-slate-300 font-semibold text-sm px-4 text-center">
+              [Hasil foto P2K]
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold text-kira-dark mb-2">P2K 2026</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                P2K 2026 adalah kegiatan penerimaan mahasiswa baru Universitas Ahmad Dahlan (UAD).
+              </p>
+            </div>
+            <button onclick="bukaModal('P2K 2026', 'Menjadi anggota divisi PDD yang bertugas merancang desain pamflet informasi, desain gate utama acara, menganimasikan twibbon peserta, serta melakukan liputan fotografi dokumentasi selama kegiatan berlangsung.', 'p2k.jpg', '[Hasil foto P2K]')"
+                    class="w-full py-2.5 px-4 rounded-lg bg-kira-dark text-white font-semibold text-sm hover:bg-kira-accent hover:text-kira-dark focus:outline-none focus:ring-2 focus:ring-kira-accent active:scale-95 transition">
+              Lihat Detail
+            </button>
+          </div>
+        </article>
+
+        <!-- Kartu Proyek 3: Anggota HIMASI -->
+        <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+          <div class="h-52 bg-slate-800 relative overflow-hidden flex items-center justify-center">
+            <img src="himasi.jpg" alt="Desain Pamflet HIMASI" 
+                 class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');" />
+            <div class="hidden text-slate-300 font-semibold text-sm px-4 text-center">
+              [Desain Pamflet HIMASI]
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-bold text-kira-dark mb-2">Anggota HIMASI</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                Himpunan Mahasiswa Sistem Informasi (HIMASI) merupakan organisasi kemahasiswaan yang berjalan di berbagai bidang.
+              </p>
+            </div>
+            <button onclick="bukaModal('Anggota HIMASI', 'Menjadi anggota divisi Media dan Komunikasi (Medkom) yang bertanggung jawab mengelola visual media sosial himpunan, meliputi pembuatan desain pamflet kegiatan, banner, desain feed Instagram, serta dokumentasi fotografi acara.', 'himasi.jpg', '[Desain Pamflet HIMASI]')"
+                    class="w-full py-2.5 px-4 rounded-lg bg-kira-dark text-white font-semibold text-sm hover:bg-kira-accent hover:text-kira-dark focus:outline-none focus:ring-2 focus:ring-kira-accent active:scale-95 transition">
+              Lihat Detail
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FOOTER (Background gelap, 3 kolom: info kontak, link navigasi, media sosial teks placeholder) -->
+  <footer id="kontak" class="bg-kira-dark text-slate-300 pt-14 pb-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
+        
+        <!-- Kolom 1: Info Kontak -->
+        <div>
+          <h3 class="text-white text-lg font-bold mb-4">Info Kontak</h3>
+          <ul class="space-y-2 text-sm">
+            <li><span class="text-kira-accent font-semibold">Email:</span> <a href="mailto:raiszaen@gmail.com" class="hover:text-white transition">raiszaen@gmail.com</a></li>
+            <li><span class="text-kira-accent font-semibold">WhatsApp:</span> <a href="https://wa.me/6287739448008" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">+62 877-3944-8008</a></li>
+            <li><span class="text-kira-accent font-semibold">Domisili:</span> Yogyakarta, Indonesia</li>
+          </ul>
+        </div>
+
+        <!-- Kolom 2: Link Navigasi -->
+        <div>
+          <h3 class="text-white text-lg font-bold mb-4">Navigasi</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-kira-accent transition">Home</a></li>
+            <li><a href="#tentang" class="hover:text-kira-accent transition">Tentang</a></li>
+            <li><a href="#proyek" class="hover:text-kira-accent transition">Proyek</a></li>
+            <li><a href="#kontak" class="hover:text-kira-accent transition">Kontak</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 3: Media Sosial (Teks Placeholder sesuai ketentuan) -->
+        <div>
+          <h3 class="text-white text-lg font-bold mb-4">Media Sosial</h3>
+          <div class="flex flex-col space-y-2 text-sm">
+            <a href="https://github.com/kangjak" target="_blank" rel="noopener noreferrer"
+               class="inline-block px-3 py-1.5 rounded bg-kira-surface text-slate-200 hover:bg-kira-accent hover:text-kira-dark font-medium transition w-fit">
+              [GitHub: github.com/kangjak]
+            </a>
+            <a href="https://instagram.com/zakiiraiss" target="_blank" rel="noopener noreferrer"
+               class="inline-block px-3 py-1.5 rounded bg-kira-surface text-slate-200 hover:bg-kira-accent hover:text-kira-dark font-medium transition w-fit">
+              [Instagram: @zakiiraiss]
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center text-xs text-slate-500 mt-8">
+        &copy; 2026 KiRa Creative &mdash; Muhammad Zaki Rais Zaen. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Proyek (Interaktif saat tombol "Lihat Detail" diklik) -->
+  <div id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-judul" class="hidden fixed inset-0 bg-black/70 z-50 items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 shadow-2xl">
+      <img id="modal-gambar" src="" alt="" class="w-full h-56 object-cover rounded-xl mb-4" />
+      <div id="modal-gambar-fallback" class="hidden w-full h-56 rounded-xl mb-4 bg-slate-800 text-slate-300 font-semibold text-sm items-center justify-center text-center px-4"></div>
+      <h4 id="modal-judul" class="text-2xl font-bold text-kira-dark mb-2">Judul Proyek</h4>
+      <h5 class="text-sm font-bold text-kira-dark mb-2">Peran &amp; Kontribusi Saya:</h5>
+      <p id="modal-deskripsi" class="text-slate-600 text-sm leading-relaxed mb-6">Deskripsi detail proyek.</p>
+      <button onclick="tutupModal()"
+              class="w-full py-2.5 rounded-lg bg-kira-accent text-kira-dark font-bold hover:bg-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-300 transition">
+        Tutup
+      </button>
+    </div>
+  </div>
+
+  <!-- Script Sederhana untuk Hamburger Menu & Modal -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpening = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', !isOpening);
+      menuBtn.setAttribute('aria-expanded', String(isOpening));
+    });
+
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    function bukaModal(judul, deskripsi, gambar, fallbackTeks) {
+      const modalGambar = document.getElementById('modal-gambar');
+      const gambarFallback = document.getElementById('modal-gambar-fallback');
+
+      modalGambar.style.display = '';
+      gambarFallback.classList.add('hidden');
+      gambarFallback.classList.remove('flex');
+      gambarFallback.textContent = fallbackTeks;
+      modalGambar.onerror = () => {
+        modalGambar.style.display = 'none';
+        gambarFallback.classList.remove('hidden');
+        gambarFallback.classList.add('flex');
+      };
+      modalGambar.src = gambar;
+      modalGambar.alt = judul;
+      document.getElementById('modal-judul').textContent = judul;
+      document.getElementById('modal-deskripsi').textContent = deskripsi;
+      const detailModal = document.getElementById('detail-modal');
+      detailModal.classList.remove('hidden');
+      detailModal.classList.add('flex');
+    }
+
+    function tutupModal() {
+      const detailModal = document.getElementById('detail-modal');
+      detailModal.classList.add('hidden');
+      detailModal.classList.remove('flex');
+    }
+
+    const detailModal = document.getElementById('detail-modal');
+
+    detailModal.addEventListener('click', (event) => {
+      if (event.target === detailModal) {
+        tutupModal();
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !detailModal.classList.contains('hidden')) {
+        tutupModal();
+      }
+    });
+  </script>
+
+</body>
+</html>
