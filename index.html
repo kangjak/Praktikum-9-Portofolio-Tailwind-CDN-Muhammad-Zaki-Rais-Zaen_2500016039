@@ -26,7 +26,6 @@
   <nav class="bg-white shadow-sm sticky top-0 z-50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16">
-        <!-- Logo Nama di Kiri -->
         <a href="#home" class="text-xl font-extrabold tracking-tight text-kira-dark hover:text-kira-accent transition-colors">
           KiRa <span class="text-kira-accent">Creative</span>
         </a>
@@ -130,7 +129,6 @@
     </div>
   </section>
 
-  <!-- 4. PROJECTS SECTION (Grid 3 kolom, 1 di mobile, 3 kartu proyek) -->
   <section id="proyek" class="py-16 md:py-24 bg-slate-100">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
@@ -139,10 +137,8 @@
         <p class="text-slate-600 mt-3 max-w-xl mx-auto">Beberapa karya desain publikasi dan dokumentasi acara yang pernah saya kerjakan.</p>
       </div>
 
-      <!-- Grid 3 Kolom (1 kolom di mobile, 2 di tablet, 3 di desktop) -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         
-        <!-- Kartu Proyek 1: Fipex 7 -->
         <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
           <div class="h-52 bg-slate-800 relative overflow-hidden flex items-center justify-center">
             <img src="fipex.jpg" alt="Desain Fipex 7" 
@@ -166,7 +162,6 @@
           </div>
         </article>
 
-        <!-- Kartu Proyek 2: P2K 2026 -->
         <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
           <div class="h-52 bg-slate-800 relative overflow-hidden flex items-center justify-center">
             <img src="p2k.jpg" alt="Hasil foto P2K 2026" 
@@ -190,7 +185,6 @@
           </div>
         </article>
 
-        <!-- Kartu Proyek 3: Anggota HIMASI -->
         <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
           <div class="h-52 bg-slate-800 relative overflow-hidden flex items-center justify-center">
             <img src="himasi.jpg" alt="Desain Pamflet HIMASI" 
@@ -218,12 +212,10 @@
     </div>
   </section>
 
-  <!-- 5. FOOTER (Background gelap, 3 kolom: info kontak, link navigasi, media sosial teks placeholder) -->
   <footer id="kontak" class="bg-kira-dark text-slate-300 pt-14 pb-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
         
-        <!-- Kolom 1: Info Kontak -->
         <div>
           <h3 class="text-white text-lg font-bold mb-4">Info Kontak</h3>
           <ul class="space-y-2 text-sm">
@@ -233,7 +225,6 @@
           </ul>
         </div>
 
-        <!-- Kolom 2: Link Navigasi -->
         <div>
           <h3 class="text-white text-lg font-bold mb-4">Navigasi</h3>
           <ul class="space-y-2 text-sm">
@@ -244,7 +235,6 @@
           </ul>
         </div>
 
-        <!-- Kolom 3: Media Sosial (Teks Placeholder sesuai ketentuan) -->
         <div>
           <h3 class="text-white text-lg font-bold mb-4">Media Sosial</h3>
           <div class="flex flex-col space-y-2 text-sm">
@@ -267,7 +257,6 @@
     </div>
   </footer>
 
-  <!-- Modal Detail Proyek (Interaktif saat tombol "Lihat Detail" diklik) -->
   <div id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-judul" class="hidden fixed inset-0 bg-black/70 z-50 items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 shadow-2xl">
       <img id="modal-gambar" src="" alt="" class="w-full h-56 object-cover rounded-xl mb-4" />
@@ -282,7 +271,6 @@
     </div>
   </div>
 
-  <!-- Script Sederhana untuk Hamburger Menu & Modal -->
   <script>
     const menuBtn = document.getElementById('menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
